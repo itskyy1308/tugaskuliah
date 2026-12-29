@@ -1,0 +1,15 @@
+.card-tugas {
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+    border-left: 4px solid #0d6efd;
+}
+.card-tugas:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 .5rem 1rem rgba(0,0,0,.08) !important;
+}
+.card-urgent {
+    border-left: 4px solid #dc3545;
+}
+.card-lewat {
+    border-left: 4px solid #6c757d;
+    opacity: 0.85;
+}
